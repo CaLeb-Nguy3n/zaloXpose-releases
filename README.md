@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Zalo_Base-v26.10.02-0068FF?style=for-the-badge" alt="Zalo Base" />
-  <img src="https://img.shields.io/badge/Mod_Version-v1.1.0-389BFF?style=for-the-badge" alt="Mod Version" />
+  <img src="https://img.shields.io/badge/Mod_Version-v1.1.1-389BFF?style=for-the-badge" alt="Mod Version" />
   <img src="https://img.shields.io/badge/UI-Liquid_Glass_120Hz-0EA5E9?style=for-the-badge" alt="Liquid Glass UI" />
   <img src="https://img.shields.io/badge/Android-8.0%2B_(No_Root)-10B981?style=for-the-badge" alt="Android 8.0+" />
 </p>
@@ -15,7 +15,11 @@
 
 **zaloXpose by Cale Nguy3n** là bản mod toàn diện cho Zalo Android (không cần root), mang giao diện **Liquid Glass 120Hz** tuỳ biến sâu, hệ thống **Control Center nút bấm trực quan**, **bảo mật khoá PIN/Sinh trắc học**, **cầu nối sao lưu Google Drive & sao lưu cục bộ**, **quản lý thành viên Nhóm/Cộng đồng**, **react tin nhắn bằng chữ hoặc emoji bất kỳ**, và **cập nhật OTA ngay trong ứng dụng**.
 
-### Có gì mới trong v1.1.0
+### Có gì mới trong v1.1.1
+
+- **Tạo Sticker từ Ảnh & Video (Sticker Studio):** Chọn ảnh tạo sticker PNG `512×512` hoặc chọn video tạo sticker động GIF lặp tự động (tuỳ chọn bo góc / hình tròn / vuông, viền trắng die-cut, chèn chữ meme), lưu bộ Sticker cá nhân và gửi ngay trong chat (mở `Aa` → **Sticker** hoặc trong Control Center).
+
+### Các nâng cấp nổi bật từ v1.1.0
 
 - **Lọc sạch tính năng rác:** Loại bỏ hoàn toàn các hook giả mạo không thực tế (fake Trưởng nhóm, fake Phó nhóm, TestHook, menu dev thử nghiệm) để app nhẹ, sạch và ổn định.
 - **React tin nhắn tuỳ chỉnh (chữ hoặc emoji bất kỳ):**
@@ -41,7 +45,7 @@
 2. Nếu đang cài Zalo gốc từ CH Play, gỡ Zalo gốc trước (sao lưu tin nhắn trước khi gỡ). Nếu đang dùng **zaloXpose v1.0.0**, có thể **cài đè trực tiếp** (hoặc bấm **Cập nhật ngay** trong OTA) mà không mất dữ liệu!
 3. Mở Zalo → tab **Cá nhân** → chọn **zaloXpose** để mở Control Center.
 
-> **SHA-256 (`zaloXpose_v1.1.0_Zalo_26.10.02.apk`):** `2aa2dc9f8bb9796b47285a5985c9c5169c4646b9cd70e668f2b979b4125a768d`
+> **SHA-256 (`zaloXpose_v1.1.1_Zalo_26.10.02.apk`):** `2aa2dc9f8bb9796b47285a5985c9c5169c4646b9cd70e668f2b979b4125a768d`
 
 ---
 
@@ -51,7 +55,11 @@
 
 **zaloXpose by Cale Nguy3n** is a comprehensive non-root Zalo Android mod featuring a customizable **120Hz Liquid Glass UI**, a button-first **Control Center**, **PIN/Biometric app lock**, **Google Drive OAuth2 & 1-tap local backup bridge**, **Community & Group Member Management**, **custom text & emoji message reactions**, and **in-app OTA updates**.
 
-### What's New in v1.1.0
+### What's New in v1.1.1
+
+- **Photo & Video Sticker Studio:** Create `512×512` die-cut PNG stickers from photos or looping animated GIF stickers from videos (rounded/circle/square, white border, optional caption), saved in your personal sticker gallery and sendable directly in chat (`Aa` → **Sticker** or Control Center).
+
+### Highlights from v1.1.0
 
 - **Junk Features Pruned:** Removed fake admin/owner spoofing, TestHook, and experimental dev menus for a leaner, cleaner build.
 - **Custom Message Reactions (Any Text or Emoji):** Tap `+` on Zalo's reaction bar (or triple-tap any message → **Custom Reaction**) to react with arbitrary text or any Unicode emoji, with 1-tap recent chips.
@@ -67,4 +75,4 @@
 2. Uninstall stock Play Store Zalo first (or install directly over **zaloXpose v1.0.0** without data loss).
 3. Open Zalo → **Me** tab → **zaloXpose** to open the Control Center.
 
-> **SHA-256 (`zaloXpose_v1.1.0_Zalo_26.10.02.apk`):** `2aa2dc9f8bb9796b47285a5985c9c5169c4646b9cd70e668f2b979b4125a768d`
+> **SHA-256 (`zaloXpose_v1.1.1_Zalo_26.10.02.apk`):** `2aa2dc9f8bb9796b47285a5985c9c5169c4646b9cd70e668f2b979b4125a768d`
