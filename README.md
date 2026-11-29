@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Zalo_Base-v26.10.02-0068FF?style=for-the-badge" alt="Zalo Base" />
-  <img src="https://img.shields.io/badge/Mod_Version-v1.1.1-389BFF?style=for-the-badge" alt="Mod Version" />
+  <img src="https://img.shields.io/badge/Mod_Version-v1.1.2-389BFF?style=for-the-badge" alt="Mod Version" />
   <img src="https://img.shields.io/badge/UI-Liquid_Glass_120Hz-0EA5E9?style=for-the-badge" alt="Liquid Glass UI" />
   <img src="https://img.shields.io/badge/Android-8.0%2B_(No_Root)-10B981?style=for-the-badge" alt="Android 8.0+" />
 </p>
@@ -14,6 +14,10 @@
 ## Tiếng Việt
 
 **zaloXpose by Cale Nguy3n** là bản mod toàn diện cho Zalo Android (không cần root), mang giao diện **Liquid Glass 120Hz** tuỳ biến sâu, hệ thống **Control Center nút bấm trực quan**, **bảo mật khoá PIN/Sinh trắc học**, **cầu nối sao lưu Google Drive & sao lưu cục bộ**, **quản lý thành viên Nhóm/Cộng đồng**, **react tin nhắn bằng chữ hoặc emoji bất kỳ**, và **cập nhật OTA ngay trong ứng dụng**.
+
+### Có gì mới trong v1.1.2
+
+- **Cài đè OTA trực tiếp trong app (tương thích mọi dòng máy Android 8–16):** Nâng cấp hệ thống cập nhật dùng `PackageInstaller.Session` + quyền `REQUEST_INSTALL_PACKAGES` tích hợp sẵn — tải bản mới có thanh tiến trình Liquid Glass ngay trong Zalo và tự bật hộp thoại **Cập nhật (cài đè)** của hệ thống, không cần tự mở file APK thủ công (hỗ trợ Samsung, Xiaomi/HyperOS, OPPO/Realme, Vivo, Pixel).
 
 ### Có gì mới trong v1.1.1
 
@@ -45,7 +49,7 @@
 2. Nếu đang cài Zalo gốc từ CH Play, gỡ Zalo gốc trước (sao lưu tin nhắn trước khi gỡ). Nếu đang dùng **zaloXpose v1.0.0**, có thể **cài đè trực tiếp** (hoặc bấm **Cập nhật ngay** trong OTA) mà không mất dữ liệu!
 3. Mở Zalo → tab **Cá nhân** → chọn **zaloXpose** để mở Control Center.
 
-> **SHA-256 (`zaloXpose_v1.1.1_Zalo_26.10.02.apk`):** `2aa2dc9f8bb9796b47285a5985c9c5169c4646b9cd70e668f2b979b4125a768d`
+> **SHA-256 (`zaloXpose_v1.1.2_Zalo_26.10.02.apk`):** `9de69d272f7da40ed57544821786d3190c9a9e4d4dac4ecf0f00ee8ad8dfdd8f`
 
 ---
 
@@ -54,6 +58,10 @@
 ## English
 
 **zaloXpose by Cale Nguy3n** is a comprehensive non-root Zalo Android mod featuring a customizable **120Hz Liquid Glass UI**, a button-first **Control Center**, **PIN/Biometric app lock**, **Google Drive OAuth2 & 1-tap local backup bridge**, **Community & Group Member Management**, **custom text & emoji message reactions**, and **in-app OTA updates**.
+
+### What's New in v1.1.2
+
+- **Direct In-Place OTA Installer (All OEMs, Android 8–16):** Upgraded the updater to stream updates via `PackageInstaller.Session` with `REQUEST_INSTALL_PACKAGES` built into the manifest — live Liquid Glass download progress bar and automatic system Update prompt (no manual APK hunting on Samsung, Xiaomi/HyperOS, OPPO, Vivo, or Pixel).
 
 ### What's New in v1.1.1
 
@@ -75,4 +83,4 @@
 2. Uninstall stock Play Store Zalo first (or install directly over **zaloXpose v1.0.0** without data loss).
 3. Open Zalo → **Me** tab → **zaloXpose** to open the Control Center.
 
-> **SHA-256 (`zaloXpose_v1.1.1_Zalo_26.10.02.apk`):** `2aa2dc9f8bb9796b47285a5985c9c5169c4646b9cd70e668f2b979b4125a768d`
+> **SHA-256 (`zaloXpose_v1.1.2_Zalo_26.10.02.apk`):** `9de69d272f7da40ed57544821786d3190c9a9e4d4dac4ecf0f00ee8ad8dfdd8f`
