@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Zalo_Base-v26.10.02-0068FF?style=for-the-badge" alt="Zalo Base" />
-  <img src="https://img.shields.io/badge/Mod_Version-v1.1.3-389BFF?style=for-the-badge" alt="Mod Version" />
+  <img src="https://img.shields.io/badge/Mod_Version-v1.1.4-389BFF?style=for-the-badge" alt="Mod Version" />
   <img src="https://img.shields.io/badge/UI-Liquid_Glass_120Hz-0EA5E9?style=for-the-badge" alt="Liquid Glass UI" />
   <img src="https://img.shields.io/badge/Android-8.0%2B_(No_Root)-10B981?style=for-the-badge" alt="Android 8.0+" />
 </p>
@@ -13,48 +13,30 @@
 
 ## Tiếng Việt
 
-**zaloXpose by Cale Nguy3n** là bản mod toàn diện cho Zalo Android (không cần root), mang giao diện **Liquid Glass 120Hz** tuỳ biến sâu, hệ thống **Control Center nút bấm trực quan**, **bảo mật khoá PIN/Sinh trắc học**, **cầu nối sao lưu Google Drive & sao lưu cục bộ**, **quản lý thành viên Nhóm/Cộng đồng**, **react tin nhắn bằng chữ hoặc emoji bất kỳ**, và **cập nhật OTA ngay trong ứng dụng**.
+**zaloXpose by Cale Nguy3n** là bản mod cho Zalo Android (không cần root), gồm giao diện **Liquid Glass 120Hz**, **Control Center**, **khoá PIN / sinh trắc học**, **sao lưu Google Drive & cục bộ**, **quản lý thành viên Nhóm/Cộng đồng**, **tạo sticker ảnh/video**, **react tin nhắn bằng chữ hoặc emoji bất kỳ**, và **cập nhật tự động trong app**.
 
-### Có gì mới trong v1.1.3
+### Có gì mới trong v1.1.4
 
-- **Liquid Glass khúc xạ viền cầu vồng (AGSL GPU):** Nâng cấp thanh điều hướng, viên kính và thẻ bằng shader AGSL chạy trực tiếp trong vùng kính (không sao chép toàn màn hình nên không lag khi cuộn). Khúc xạ hình nền thật qua viền cong kèm tán sắc RGB nhẹ trên Android 13–16.
-- **Bảng thông báo cập nhật mới khi mở app:** Tự kiểm tra mỗi lần mở Zalo và hiện bảng cập nhật gọn gàng ở cạnh dưới (xem danh sách thay đổi, tên file APK, dung lượng và nút **Cài đặt ngay** tải + cài đè trực tiếp).
+- **Bỏ viền màu cầu vồng, chuyển sang kính trong trung tính kiểu iOS:** Viền kính giờ chỉ giữ ánh sáng trắng/bạc nhẹ ở mép, sạch và thật hơn.
+- **Chuyển động Liquid Glass kiểu iPhone (lò xo 120Hz, không lag):**
+  - Chạm vào thanh tab đáy, viên kính phồng nhẹ và trượt đàn hồi theo ngón tay qua từng tab kèm phản hồi rung nhẹ.
+  - Viên kính tự co giãn theo vận tốc kéo/chuyển tab, ánh sáng trên kính trượt theo hướng di chuyển, icon phóng nhẹ dưới mặt kính rồi nảy về gọn gàng khi thả tay.
+  - Nút bấm và thẻ dùng hiệu ứng nhấn lún đàn hồi kiểu thạch, chỉ chạy khi đang chạm nên không tốn pin hay gây khựng khi cuộn.
 
-### Có gì mới trong v1.1.2
+### Các bản trước
 
-- **Cài đè OTA trực tiếp trong app (tương thích mọi dòng máy Android 8–16):** Nâng cấp hệ thống cập nhật dùng `PackageInstaller.Session` + quyền `REQUEST_INSTALL_PACKAGES` tích hợp sẵn — tải bản mới có thanh tiến trình Liquid Glass ngay trong Zalo và tự bật hộp thoại **Cập nhật (cài đè)** của hệ thống, không cần tự mở file APK thủ công (hỗ trợ Samsung, Xiaomi/HyperOS, OPPO/Realme, Vivo, Pixel).
-
-### Có gì mới trong v1.1.1
-
-- **Tạo Sticker từ Ảnh & Video (Sticker Studio):** Chọn ảnh tạo sticker PNG `512×512` hoặc chọn video tạo sticker động GIF lặp tự động (tuỳ chọn bo góc / hình tròn / vuông, viền trắng die-cut, chèn chữ meme), lưu bộ Sticker cá nhân và gửi ngay trong chat (mở `Aa` → **Sticker** hoặc trong Control Center).
-
-### Các nâng cấp nổi bật từ v1.1.0
-
-- **Lọc sạch tính năng rác:** Loại bỏ hoàn toàn các hook giả mạo không thực tế (fake Trưởng nhóm, fake Phó nhóm, TestHook, menu dev thử nghiệm) để app nhẹ, sạch và ổn định.
-- **React tin nhắn tuỳ chỉnh (chữ hoặc emoji bất kỳ):**
-  - Mở nút `+` trên thanh thả cảm xúc tin nhắn (hoặc chạm 3 lần tin nhắn → **React tuỳ chỉnh**) để nhập **bất kỳ chữ hoặc emoji nào** (ví dụ: `OK`, `Đỉnh`, `10đ`, `Chốt`, `🫡`, `❤️‍🔥`), lưu sẵn danh sách react gần đây để bấm 1 chạm.
-- **Liquid Glass — Độ trong suốt liên tục & Hiệu ứng ánh sáng quang học:**
-  - Thanh trượt liên tục **0% (Kính trong suốt) → 100% (Đục đặc)** kèm preset 1 chạm và thanh chỉnh **Ánh sáng quang học & viền khúc xạ Fresnel (0% – 150%)**, cập nhật tức thì không cần khởi động lại.
-- **Tuỳ biến màu giao diện chuyên sâu:**
-  - **6 bảng màu gợi ý hệ thống** (*Băng iOS*, *Sapphire*, *Tím Cực Quang*, *Hồng Anh Đào*, *Ngọc Lục Bảo*, *Hổ Phách*) và **chỉnh màu riêng từng thành phần** (*Điểm nhấn*, *Thanh đáy*, *Thanh trên*, *Khung nhập*, *Cửa sổ*, *Thẻ kính*) bằng bảng màu hoặc mã Hex `#RRGGBB`.
-- **Nâng cấp bảo mật toàn diện:**
-  - Khoá **PIN (mã hoá PBKDF2-HMAC-SHA256, khoá tạm 30s khi sai 5 lần)** + **Vân tay / Khuôn mặt** bảo vệ Trung tâm điều khiển và Privacy Shield (cửa sổ PIN luôn giữ `FLAG_SECURE`).
-  - Lưu cấu hình atomic quyền `0600`, tự động ẩn mã PIN/token khi xuất JSON, tắt log mặc định (`outputLog: false`), tuỳ chọn bật DNS-over-HTTPS (DoH).
-- **Sửa lỗi sao lưu Google Drive ("Có lỗi xảy ra") & Sao lưu cục bộ 1 chạm:**
-  - Tự động mở **Cầu nối sao lưu Google Drive OAuth2** khi Play Services chặn đăng nhập mặc định do khác chữ ký bản mod — kết nối bằng OAuth2 qua trình duyệt để dùng sao lưu Google Drive thật, hoặc **Sao lưu cục bộ ZIP 1 chạm** lưu vào `Downloads/zaloXpose_Backups/`.
-- **Hệ thống quản lý thành viên Nhóm & Cộng đồng:**
-  - Chỉ hiển thị nhóm/cộng đồng bạn nắm quyền **Trưởng nhóm / Phó nhóm thật** do Zalo xác thực.
-  - Hỗ trợ tìm kiếm, lọc theo vai trò/ghi chú/ẩn cục bộ, ghi chú & gắn nhãn riêng tư (`0600`), ẩn tin cục bộ từng thành viên, cùng các thao tác quản trị thật: bổ nhiệm/gỡ Phó nhóm (Trưởng nhóm), xoá khỏi nhóm và chặn thành viên.
-- **Giao diện nút bấm 1 chạm trực quan:**
-  - Thanh nút nhanh ngay đầu Control Center (*Nhóm & TV*, *Sao lưu*, *Riêng tư*, *Khoá PIN*), preset TTL 1 chạm (`Tắt`, `10s`, `1p`, `1h`, `24h`), nút `Aa` định dạng chữ RTF/Thẻ TB.
+- **v1.1.3:** Bảng thông báo cập nhật mới ở cạnh dưới ngay khi mở app (xem thay đổi, tên file APK, dung lượng và nút **Cài đặt ngay**).
+- **v1.1.2:** Cài đè OTA trực tiếp qua `PackageInstaller.Session` + quyền `REQUEST_INSTALL_PACKAGES` tích hợp sẵn cho mọi dòng máy Android 8–16.
+- **v1.1.1:** Sticker Studio tạo sticker tĩnh PNG `512×512` từ ảnh và sticker động GIF lặp từ video.
+- **v1.1.0:** Gỡ bỏ các hook giả mạo không thực tế; thêm react tin nhắn tuỳ chỉnh (chữ hoặc emoji bất kỳ); thanh trượt độ trong suốt & ánh sáng Liquid Glass + 6 bảng màu & chỉnh màu từng thành phần; khoá PIN PBKDF2 + sinh trắc học; cầu nối sao lưu Google Drive OAuth2 & sao lưu cục bộ ZIP; quản lý thành viên Nhóm/Cộng đồng cho Trưởng/Phó nhóm thật.
 
 ### Tải xuống & Cài đặt
 
-1. Tải tệp APK mới nhất tại mục **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
-2. Nếu đang cài Zalo gốc từ CH Play, gỡ Zalo gốc trước (sao lưu tin nhắn trước khi gỡ). Nếu đang dùng **zaloXpose v1.0.0**, có thể **cài đè trực tiếp** (hoặc bấm **Cập nhật ngay** trong OTA) mà không mất dữ liệu!
-3. Mở Zalo → tab **Cá nhân** → chọn **zaloXpose** để mở Control Center.
+1. Tải APK mới nhất tại **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
+2. Nếu đang dùng Zalo gốc từ CH Play, sao lưu tin nhắn rồi gỡ Zalo gốc trước khi cài. Nếu đang dùng **zaloXpose bản cũ**, cài đè trực tiếp hoặc bấm **Cài đặt ngay** trong bảng cập nhật để giữ nguyên dữ liệu.
+3. Mở Zalo → tab **Cá nhân** → **zaloXpose**.
 
-> **SHA-256 (`zaloXpose_v1.1.3_Zalo_26.10.02.apk`):** `ec74c8ab7c8913db624240a5d7ccedf4a368f045bd2f79cb014d0d617c26eabd`
+> **SHA-256 (`zaloXpose_v1.1.4_Zalo_26.10.02.apk`):** `19cde9f7df0e18fa1740fcf6d5444189f60588be7c70949c0d2b1449976476a2`
 
 ---
 
@@ -62,35 +44,26 @@
 
 ## English
 
-**zaloXpose by Cale Nguy3n** is a comprehensive non-root Zalo Android mod featuring a customizable **120Hz Liquid Glass UI**, a button-first **Control Center**, **PIN/Biometric app lock**, **Google Drive OAuth2 & 1-tap local backup bridge**, **Community & Group Member Management**, **custom text & emoji message reactions**, and **in-app OTA updates**.
+**zaloXpose by Cale Nguy3n** is a non-root Zalo Android mod featuring a **120Hz Liquid Glass UI**, **Control Center**, **PIN/Biometric lock**, **Google Drive & local backup**, **Group/Community member management**, **photo & video sticker maker**, **custom text/emoji message reactions**, and **in-app OTA updates**.
 
-### What's New in v1.1.3
+### What's New in v1.1.4
 
-- **Optical Liquid Glass with Edge Refraction (AGSL GPU):** Renders curved-bezel refraction, subtle RGB dispersion, and crisp rim speculars directly inside each glass region on Android 13–16 without full-screen FBO copies or scroll lag.
-- **Startup Update Sheet:** Checks for updates when opening Zalo and displays a clean bottom sheet showing changes, package filename, file size, and an inline **Install here** button.
+- **Neutral iOS-style glass:** Removed the painted rainbow borders from v1.1.3 in favor of clean white/silver Fresnel rim highlights.
+- **iOS-style Liquid Glass motion (120Hz spring physics, zero scroll lag):**
+  - Bottom tab droplet inflates on press, follows finger scrubbing across tabs with tab-crossing haptics, stretches with velocity while preserving volume, magnifies icons smoothly underneath, and snaps home with damped spring overshoot.
+  - Tactile jelly spring press on buttons and cards, running only while active (0% idle overhead).
 
-### What's New in v1.1.2
+### Previous Releases
 
-- **Direct In-Place OTA Installer (All OEMs, Android 8–16):** Upgraded the updater to stream updates via `PackageInstaller.Session` with `REQUEST_INSTALL_PACKAGES` built into the manifest — live Liquid Glass download progress bar and automatic system Update prompt (no manual APK hunting on Samsung, Xiaomi/HyperOS, OPPO, Vivo, or Pixel).
-
-### What's New in v1.1.1
-
-- **Photo & Video Sticker Studio:** Create `512×512` die-cut PNG stickers from photos or looping animated GIF stickers from videos (rounded/circle/square, white border, optional caption), saved in your personal sticker gallery and sendable directly in chat (`Aa` → **Sticker** or Control Center).
-
-### Highlights from v1.1.0
-
-- **Junk Features Pruned:** Removed fake admin/owner spoofing, TestHook, and experimental dev menus for a leaner, cleaner build.
-- **Custom Message Reactions (Any Text or Emoji):** Tap `+` on Zalo's reaction bar (or triple-tap any message → **Custom Reaction**) to react with arbitrary text or any Unicode emoji, with 1-tap recent chips.
-- **Continuous Liquid Glass Opacity & Optical Lighting:** Smooth **0% (Crystal Clear) → 100% (Opaque)** opacity slider + **0%–150% Fresnel optical lighting** slider with live preview.
-- **Deep Color Customization:** 6 system-suggested palettes + per-component custom ARGB/Hex (`#RRGGBB`) color overrides for Accent, Bottom Dock, Top Bar, Chat Bar, Sheet, and Cards.
-- **Security Hardening:** PBKDF2-SHA256 PIN (5-attempt lockout) + Biometric lock for Control Center & Privacy Shield, `0600` atomic config with redacted exports, gated logging, optional DoH.
-- **Google Drive Backup Fix & 1-Tap Local Backup:** Replaces the dead-end *"An error occurred"* Play Services signature failure with a Liquid Glass OAuth2 Drive Bridge + 1-tap local ZIP backup to `Downloads/zaloXpose_Backups/`.
-- **Community & Group Member Management:** Verified real Owner/Admin panel with search, filters, `0600` moderator notes/tags, clearly labeled local per-member mute, and real server-backed admin actions (promote/demote, kick, block).
+- **v1.1.3:** Docked startup update sheet showing changelog, package details, and inline **Install here** button.
+- **v1.1.2:** Direct in-place OTA installer via `PackageInstaller.Session` + manifest `REQUEST_INSTALL_PACKAGES` across Android 8–16 OEMs.
+- **v1.1.1:** Photo (`512×512` PNG) & looping video GIF Sticker Studio.
+- **v1.1.0:** Pruned fake admin/owner hooks; custom text/emoji reactions; continuous glass opacity/lighting + 6 palettes & per-component color overrides; PBKDF2 PIN + Biometric lock; OAuth2 Google Drive & local ZIP backup; verified Owner/Admin member management.
 
 ### Download & Install
 
 1. Download the latest APK from **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
-2. Uninstall stock Play Store Zalo first (or install directly over **zaloXpose v1.0.0** without data loss).
-3. Open Zalo → **Me** tab → **zaloXpose** to open the Control Center.
+2. Uninstall Play Store Zalo first (or install directly over an earlier **zaloXpose** build without losing data).
+3. Open Zalo → **Me** tab → **zaloXpose**.
 
-> **SHA-256 (`zaloXpose_v1.1.3_Zalo_26.10.02.apk`):** `ec74c8ab7c8913db624240a5d7ccedf4a368f045bd2f79cb014d0d617c26eabd`
+> **SHA-256 (`zaloXpose_v1.1.4_Zalo_26.10.02.apk`):** `19cde9f7df0e18fa1740fcf6d5444189f60588be7c70949c0d2b1449976476a2`
