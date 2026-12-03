@@ -30,7 +30,7 @@
 2. Nếu đang dùng Zalo gốc từ CH Play, sao lưu tin nhắn rồi gỡ Zalo gốc trước khi cài. Nếu đang dùng **zaloXpose bản cũ (`v1.1.5` / `v1.1.6` / `v1.1.7`)**, cài đè trực tiếp (hoặc bấm **Cài đặt ngay** trong bảng cập nhật) để giữ nguyên toàn bộ dữ liệu.
 3. Mở Zalo → tab **Cá nhân** → **zaloXpose**.
 
-> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `8066e3db937d3f76daa0a5317ce2db1ac0b79437f5e5d7890011b1e01d7db819`
+> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `856527e4ec7489b426f4887c233760b9bdd4cf9b817816683660b543c3ec0dc3`
 
 ---
 
@@ -55,4 +55,4 @@
 2. If you use Play Store Zalo, back up messages and uninstall it first. If upgrading from an older **zaloXpose** build (`v1.1.5` / `v1.1.6` / `v1.1.7`), install directly over it (or tap **Install here** in the update sheet) to keep all data.
 3. Open Zalo → **Me** tab → **zaloXpose**.
 
-> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `8066e3db937d3f76daa0a5317ce2db1ac0b79437f5e5d7890011b1e01d7db819`
+> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `856527e4ec7489b426f4887c233760b9bdd4cf9b817816683660b543c3ec0dc3`
