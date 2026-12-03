@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Zalo_Base-v26.11.02-0068FF?style=for-the-badge" alt="Zalo Base" />
-  <img src="https://img.shields.io/badge/Mod_Version-v1.1.7-389BFF?style=for-the-badge" alt="Mod Version" />
+  <img src="https://img.shields.io/badge/Mod_Version-v2.0.0-389BFF?style=for-the-badge" alt="Mod Version" />
   <img src="https://img.shields.io/badge/UI-Liquid_Glass_120Hz-0EA5E9?style=for-the-badge" alt="Liquid Glass UI" />
   <img src="https://img.shields.io/badge/Android-8.0%2B_(No_Root)-10B981?style=for-the-badge" alt="Android 8.0+" />
 </p>
@@ -13,33 +13,24 @@
 
 ## Tiếng Việt
 
-**zaloXpose by Cale Nguy3n** là bản mod cho Zalo Android `arm64-v8a` (không cần root), gồm giao diện **Liquid Glass 120Hz**, **Control Center**, **khoá PIN / sinh trắc học**, **sao lưu Google Drive & cục bộ**, **quản lý thành viên Nhóm/Cộng đồng**, **tạo sticker ảnh/video**, **react tin nhắn bằng chữ hoặc emoji bất kỳ**, và **cập nhật tự động trong app**.
+**zaloXpose by Cale Nguy3n** là bản mod cho Zalo Android `arm64-v8a` (không cần root, tương thích Android 8–16 & Zalo `26.10.x` / `26.11.x` / `26.12+`), trang bị giao diện **Liquid Glass 120Hz**, **Voice DSP & Clone Studio (có NUKE VOICE)**, **chạm 3 lần sửa tin nhắn & react tuỳ chỉnh**, **sao lưu mã hoá AES-256-GCM**, **khoá PIN / sinh trắc học**, **quản lý thành viên Nhóm/Cộng đồng**, **tạo sticker ảnh/video** và **cache DexKit bền vững**.
 
-### Có gì mới trong v1.1.7
+### Có gì mới trong v2.0.0 (tổng hợp từ v1.1.8 → v2.0.0)
 
-- **Vá triệt để lỗi văng ngay lúc mở app trên Zalo `26.11.02` (`v1.1.6`):**
-  - Thêm `SpoofZaloSignatureHook` giả lập chữ ký gốc `zingtalk` (417 byte) trong tiến trình Zalo, giúp `libnative_utils.so` (`InitializeConfig` / `AESUtils`) vượt qua bước kiểm tra chữ ký thay vì gọi `System.exit(0)`.
-  - Nâng `versionCode` lên `261102902` cùng chữ ký cũ — máy đang dính `v1.1.6` hoặc đang ở `v1.1.5` cài đè trực tiếp không mất dữ liệu.
-- **Vá thêm 11 hook bị hụt matcher trên Zalo `26.11.02` (đã kiểm chứng trên Android 15 `arm64-v8a`, 0 lỗi hook):**
-  - Chống thu hồi / chống xoá tin nhắn (`AntiRecallDeleteHook`, `AntiRecallDeleteChatRowHook`), Ẩn đang nhập (`SilentTypingHook`), Ẩn quảng cáo (`HideAdsHook`), Chặn tracking & Firebase (`DisableZaloTrackingHook`, `DisableFirebaseLoggingHook`), Mở khoá zCloud (`UnlockZCloudHook`), Gắn nhãn hội thoại (`EnableLabelHook`), Cầu nối sao lưu Google Drive (`RestoreGoogleDriveBackupHook`), Cài đặt riêng tư (`ZaloXposedSettingsMenuHook`) và nhận diện ngôn ngữ (`Utils`).
-
-### Các bản trước
-
-- **v1.1.6:** Nâng cấp nền Zalo `26.11.02` (`arm64-v8a`, căn lề 16KB), relocate `classes7.dex` NPatch tránh xung đột R8.
-- **v1.1.5:** Tự đồng bộ màu Liquid Glass theo theme Sáng/Tối bên trong Zalo; thanh tab đáy nổi trong suốt với GPU `RenderNode` blur + ánh sáng xuyên từ sau kiểu iPhone; sửa lỗi tự hiện bảng thông báo cập nhật khi mở app.
-- **v1.1.4:** Kính trong trung tính kiểu iOS và vật lý lò xo 120Hz cho viên kính thanh tab đáy + nhấn nút đàn hồi.
-- **v1.1.3:** Bảng thông báo cập nhật gọn ở cạnh dưới kèm nút **Cài đặt ngay**.
-- **v1.1.2:** Cài đè OTA trực tiếp qua `PackageInstaller.Session` + quyền `REQUEST_INSTALL_PACKAGES` tích hợp sẵn cho mọi dòng máy Android 8–16.
-- **v1.1.1:** Sticker Studio tạo sticker tĩnh PNG `512×512` từ ảnh và sticker động GIF lặp từ video.
-- **v1.1.0:** Gỡ hook giả mạo; react tin nhắn tuỳ chỉnh (chữ hoặc emoji bất kỳ); chỉnh độ trong suốt, ánh sáng và màu từng thành phần; khoá PIN PBKDF2 + sinh trắc học; cầu nối sao lưu Google Drive OAuth2 & sao lưu cục bộ ZIP; quản lý thành viên Nhóm/Cộng đồng cho Trưởng/Phó nhóm thật.
+- **Cache DexKit bền vững (`HookDescriptorCache`):** Tự lưu & kiểm tra dấu vân tay APK/module (quyền `0600`, ghi nguyên tử) giúp mở lại Zalo nhanh hơn rõ rệt và tự làm mới khi nâng cấp bản mới.
+- **Sao lưu mã hoá AES-256-GCM (`.zxenc`) & Xuất/Nhập chọn lọc:** Mã hoá mật khẩu bằng PBKDF2-HMAC-SHA256 + AES-256-GCM với hộp thoại bảo vệ `FLAG_SECURE`; hỗ trợ chọn phạm vi sao lưu (`Tất cả`, `Giao diện`, `Voice DSP`, `Riêng tư & Chat`).
+- **Voice DSP, Clone Studio & NUKE VOICE:** Bộ xử lý PCM16 `AudioRecord` thời gian thực với 4 chế độ giả giọng (**Nữ**, **Nam**, **Bé trai**, **Encrypted Synth**), **NUKE VOICE** (tăng âm trầm + bỏ qua bộ lọc NS/AEC/AGC phần cứng), EQ 3 dải, Noise Gate, Pitch Shifter (`0.65×–1.55×`) và phổ âm trực tiếp.
+- **Control Center & Liquid Glass 120Hz nâng cấp:** Thanh lọc nhóm tính năng cố định (`All | Visual | Voice & Chat | Privacy | System`), thanh trạng thái trực tiếp, nút bật nhanh NUKE, chẩn đoán sức khoẻ hook (`HookHealthRegistry`) và `ZaloResolver` tập trung.
+- **Chạm 3 lần 2 tab (Sửa tin nhắn & React tuỳ chỉnh):** Sửa chữ/giờ/màu/trích dẫn cục bộ hoặc thả react bằng chữ/emoji bất kỳ với bộ chọn emoji theo nhóm và chỉnh số lượng (`1–99`).
+- **Bảo mật, ổn định & đóng gói chuẩn hoá:** `ModUpdateChecker` đồng bộ trực tiếp từ `BuildConfig.VERSION_NAME`, khoá PBKDF2 giới hạn số vòng + khoá tạm 30 giây, chặn ghi đè khoá bảo mật khi import JSON, giải phóng bộ nhớ DexKit sau khởi tạo, hỗ trợ ID 64-bit và căn lề 16KB cho Android 15/16 kèm `SHA256SUMS.txt`.
 
 ### Tải xuống & Cài đặt
 
-1. Tải APK mới nhất tại **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
-2. Nếu đang dùng Zalo gốc từ CH Play, sao lưu tin nhắn rồi gỡ Zalo gốc trước khi cài. Nếu đang dùng **zaloXpose bản cũ (`v1.1.5` / `v1.1.6`)**, cài đè trực tiếp để giữ nguyên dữ liệu.
+1. Tải APK mới nhất và `SHA256SUMS.txt` tại **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
+2. Nếu đang dùng Zalo gốc từ CH Play, sao lưu tin nhắn rồi gỡ Zalo gốc trước khi cài. Nếu đang dùng **zaloXpose bản cũ (`v1.1.5` / `v1.1.6` / `v1.1.7`)**, cài đè trực tiếp (hoặc bấm **Cài đặt ngay** trong bảng cập nhật) để giữ nguyên toàn bộ dữ liệu.
 3. Mở Zalo → tab **Cá nhân** → **zaloXpose**.
 
-> **SHA-256 (`zaloXpose_v1.1.7_Zalo_26.11.02.apk`):** `b4a1d044116bd91bbe7e432a3a1fe5a5351d994a77395bc6c8ccb2aa263ece0a`
+> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `8066e3db937d3f76daa0a5317ce2db1ac0b79437f5e5d7890011b1e01d7db819`
 
 ---
 
@@ -47,28 +38,21 @@
 
 ## English
 
-**zaloXpose by Cale Nguy3n** is a non-root `arm64-v8a` Zalo Android mod featuring a **120Hz Liquid Glass UI**, **Control Center**, **PIN/Biometric lock**, **Google Drive & local backup**, **Group/Community member management**, **photo & video sticker maker**, **custom text/emoji message reactions**, and **in-app OTA updates**.
+**zaloXpose by Cale Nguy3n** is a non-root `arm64-v8a` Zalo Android mod (Android 8–16, Zalo `26.10.x` / `26.11.x` / `26.12+`) delivering a **120Hz Liquid Glass UI**, **real-time Voice DSP & Clone Studio**, **triple-tap 2-tab message editor & custom reactions**, **AES-256-GCM encrypted backups**, **PIN/Biometric App Lock**, **Group/Community member manager**, **photo/video Sticker Studio**, and **persistent DexKit caching**.
 
-### What's New in v1.1.7
+### What's New in v2.0.0 (cumulative v1.1.8 → v2.0.0)
 
-- **Fixed instant crash on launch on Zalo `26.11.02` (`v1.1.6`):**
-  - Added `SpoofZaloSignatureHook` to spoof Zalo's in-process `PackageInfo` signatures (`CN=zingtalk`, 417-byte X.509 cert) so `libnative_utils.so` passes integrity verification instead of invoking `System.exit(0)`.
-  - Bumped `versionCode` to `261102902` with the same signing key so devices on `v1.1.6` or `v1.1.5` can install directly in place without losing data.
-- **Fixed 11 additional hooks broken by `26.11.02` R8 optimizations (verified on Android 15 `arm64-v8a`, zero hook errors):**
-  - Anti-Recall / Anti-Delete, Silent Typing, Hide Ads, Tracking & Firebase blockers, zCloud Unlock, Chat Labels, Google Drive Backup Bridge, Privacy Settings hook, and Language detection.
-
-### Previous Releases
-
-- **v1.1.6:** Updated Zalo base to `26.11.02` (`arm64-v8a`, 16KB page-aligned) with relocated NPatch `classes7.dex`.
-- **v1.1.5:** Automatic Zalo in-app Light/Dark theme sync; floating translucent iOS-style bottom dock with scoped GPU `RenderNode` blur & live backlight transmission; fixed startup update sheet trigger on `ZaloLauncherActivity`.
-- **v1.1.4:** Neutral iOS-style glass with 120Hz spring droplet physics, finger-scrub tab switching, and jelly button press.
-- **v1.1.3:** Docked startup update sheet with changelog, package details, and inline **Install here** button.
-- **v1.1.2:** Direct in-place OTA installer via `PackageInstaller.Session` + manifest `REQUEST_INSTALL_PACKAGES` across Android 8–16 OEMs.
+- **Persistent DexKit Cache (`HookDescriptorCache`):** Atomic `0600` cache fingerprinted by APK size/mtime and module version to accelerate warm launches across loader, `Utils`, `ZaloResolver`, and core privacy hooks.
+- **AES-256-GCM Encrypted Backups (`.zxenc`) & Selective Export/Import:** PBKDF2-HMAC-SHA256 + AES-256-GCM passphrase encryption with `FLAG_SECURE` dialogs and scoped export/import (`all`, `appearance`, `voice_dsp`, `privacy_chat`).
+- **Voice DSP, Clone Studio & NUKE VOICE:** Real-time PCM16 `AudioRecord` DSP with 4 Voice Clone presets (**Woman**, **Man**, **Boy**, **Encrypted Synth**), **NUKE VOICE** (sub-bass overdrive + automatic hardware NS/AEC/AGC bypass), 3-band EQ, Noise Gate, Pitch Shifter (`0.65×–1.55×`), and animated spectrum preview.
+- **Upgraded Control Center & Liquid Glass 120Hz:** Pinned category navigation tabs (`All | Visual | Voice & Chat | Privacy | System`), live status strip, 1-tap NUKE toggle, `ZaloResolver`, and `HookHealthRegistry` diagnostics.
+- **Triple-Tap 2-Tab Message Tools & Rich Custom Reactions:** Local text/time/color/quote editing + custom text/emoji reactions with categorized pickers and customizable counts (`1–99`).
+- **Hardened Security, Performance & Packaging:** `ModUpdateChecker.CURRENT_VERSION` synced from `BuildConfig.VERSION_NAME`, lock-free `Config` & `ResourceHook`, DexKit memory release post-init, 64-bit group/user IDs, 16KB page-aligned packaging, and published `SHA256SUMS.txt`.
 
 ### Download & Install
 
-1. Download the latest APK from **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
-2. If you use Play Store Zalo, back up messages and uninstall it first. If upgrading from an older **zaloXpose** build (`v1.1.5` / `v1.1.6`), install directly over it to keep all data.
+1. Download the latest APK and `SHA256SUMS.txt` from **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
+2. If you use Play Store Zalo, back up messages and uninstall it first. If upgrading from an older **zaloXpose** build (`v1.1.5` / `v1.1.6` / `v1.1.7`), install directly over it (or tap **Install here** in the update sheet) to keep all data.
 3. Open Zalo → **Me** tab → **zaloXpose**.
 
-> **SHA-256 (`zaloXpose_v1.1.7_Zalo_26.11.02.apk`):** `b4a1d044116bd91bbe7e432a3a1fe5a5351d994a77395bc6c8ccb2aa263ece0a`
+> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `8066e3db937d3f76daa0a5317ce2db1ac0b79437f5e5d7890011b1e01d7db819`
