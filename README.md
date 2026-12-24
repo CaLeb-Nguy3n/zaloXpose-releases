@@ -1,58 +1,69 @@
-# zaloXpose by Cale Nguy3n
+# zaloXpose
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Zalo_Base-v26.11.02-0068FF?style=for-the-badge" alt="Zalo Base" />
-  <img src="https://img.shields.io/badge/Mod_Version-v2.0.0-389BFF?style=for-the-badge" alt="Mod Version" />
-  <img src="https://img.shields.io/badge/UI-Liquid_Glass_120Hz-0EA5E9?style=for-the-badge" alt="Liquid Glass UI" />
-  <img src="https://img.shields.io/badge/Android-8.0%2B_(No_Root)-10B981?style=for-the-badge" alt="Android 8.0+" />
-</p>
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/CaLeb-Nguy3n/zaloXpose-releases)](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)
+[![Target Zalo](https://img.shields.io/badge/Zalo-26.11.02%20(arm64--v8a)-0068FF.svg)](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)
 
-> **Tiếng Việt** | **[English Version Below](#english)**
+An open-source Xposed / LSPosed / NPatch module for **Zalo Android**, forked from and built upon [ElectroHeavenVN/ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed) under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
 ---
 
-## Tiếng Việt
+## Highlights (v2.1.0)
 
-**zaloXpose by Cale Nguy3n** là bản mod cho Zalo Android `arm64-v8a` (không cần root, tương thích Android 8–16 & Zalo `26.10.x` / `26.11.x` / `26.12+`), trang bị giao diện **Liquid Glass 120Hz**, **Voice DSP & Clone Studio (có NUKE VOICE)**, **chạm 3 lần sửa tin nhắn & react tuỳ chỉnh**, **sao lưu mã hoá AES-256-GCM**, **khoá PIN / sinh trắc học**, **quản lý thành viên Nhóm/Cộng đồng**, **tạo sticker ảnh/video** và **cache DexKit bền vững**.
+### Liquid Glass UI & 120Hz Motion Engine
+- **Real Liquid Glass & Glassmorphism:** AGSL optical glass shaders (API 33+) with curved-bezel refraction, subtle chromatic edge dispersion, Fresnel specular rims, frosted micro-grain, and live blurred floating dock / top bar / chat input capsule.
+- **120Hz Spring Physics Motion:** Early Tier-0 hook installation, spring-launched chat bubbles, scroll-only 120Hz list wave (zero idle ZCloud/TabMe jitter), screen push transitions, native Dialog spring pop-in, and prism spark bursts on Send.
+- **Deep Color & Wallpaper Studio:** Continuous glass opacity & optical lighting sliders, curated palettes, per-component color customization, and custom app wallpaper with opacity control.
 
-### Có gì mới trong v2.0.0 (tổng hợp từ v1.1.8 → v2.0.0)
+### Liquid Glass Video Stickers & Font Injection
+- **Sticker Studio (Photo & Video):** Create 512px PNG stickers or looping animated GIF89a video stickers with **5 frame styles** (*Liquid Glass*, *Glassmorphism*, *Crystal Lens*, *White Border*, *None*), animated sweeping specular sheen, frosted glassmorphism caption pills, and adaptive Median-Cut + Floyd-Steinberg dithering.
+- **Custom Font Injection (`.ttf` / `.otf`):** Inject custom TrueType/OpenType font files from device storage or built-in presets across the entire Zalo UI or chat bubbles only, accessible from Control Center and the chat `Aa` menu.
 
-- **Cache DexKit bền vững (`HookDescriptorCache`):** Tự lưu & kiểm tra dấu vân tay APK/module (quyền `0600`, ghi nguyên tử) giúp mở lại Zalo nhanh hơn rõ rệt và tự làm mới khi nâng cấp bản mới.
-- **Sao lưu mã hoá AES-256-GCM (`.zxenc`) & Xuất/Nhập chọn lọc:** Mã hoá mật khẩu bằng PBKDF2-HMAC-SHA256 + AES-256-GCM với hộp thoại bảo vệ `FLAG_SECURE`; hỗ trợ chọn phạm vi sao lưu (`Tất cả`, `Giao diện`, `Voice DSP`, `Riêng tư & Chat`).
-- **Voice DSP, Clone Studio & NUKE VOICE:** Bộ xử lý PCM16 `AudioRecord` thời gian thực với 4 chế độ giả giọng (**Nữ**, **Nam**, **Bé trai**, **Encrypted Synth**), **NUKE VOICE** (tăng âm trầm + bỏ qua bộ lọc NS/AEC/AGC phần cứng), EQ 3 dải, Noise Gate, Pitch Shifter (`0.65×–1.55×`) và phổ âm trực tiếp.
-- **Control Center & Liquid Glass 120Hz nâng cấp:** Thanh lọc nhóm tính năng cố định (`All | Visual | Voice & Chat | Privacy | System`), thanh trạng thái trực tiếp, nút bật nhanh NUKE, chẩn đoán sức khoẻ hook (`HookHealthRegistry`) và `ZaloResolver` tập trung.
-- **Chạm 3 lần 2 tab (Sửa tin nhắn & React tuỳ chỉnh):** Sửa chữ/giờ/màu/trích dẫn cục bộ hoặc thả react bằng chữ/emoji bất kỳ với bộ chọn emoji theo nhóm và chỉnh số lượng (`1–99`).
-- **Bảo mật, ổn định & đóng gói chuẩn hoá:** `ModUpdateChecker` đồng bộ trực tiếp từ `BuildConfig.VERSION_NAME`, khoá PBKDF2 giới hạn số vòng + khoá tạm 30 giây, chặn ghi đè khoá bảo mật khi import JSON, giải phóng bộ nhớ DexKit sau khởi tạo, hỗ trợ ID 64-bit và căn lề 16KB cho Android 15/16 kèm `SHA256SUMS.txt`.
+### Voice DSP & Nuke Loud-Mic
+- **Real-Time Voice DSP:** In-process PCM16 `AudioRecord` + `MediaRecorder` AAC pipeline with 3-band EQ, pitch shifter, noise gate, voice morphing (*Woman*, *Man*, *Boy*, *Encrypted Synth*), and hardware NS/AEC/AGC controls.
+- **NUKE VOICE (Discord Loud Mic):** 60 Hz DC/rumble HPF, speech-presence boost (2.4 kHz), voice-envelope-gated overdrive grit, and zero-DC brickwall clipping so voice stays loud, punchy, and intelligible while silence remains quiet.
 
-### Tải xuống & Cài đặt
-
-1. Tải APK mới nhất và `SHA256SUMS.txt` tại **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
-2. Nếu đang dùng Zalo gốc từ CH Play, sao lưu tin nhắn rồi gỡ Zalo gốc trước khi cài. Nếu đang dùng **zaloXpose bản cũ (`v1.1.5` / `v1.1.6` / `v1.1.7`)**, cài đè trực tiếp (hoặc bấm **Cài đặt ngay** trong bảng cập nhật) để giữ nguyên toàn bộ dữ liệu.
-3. Mở Zalo → tab **Cá nhân** → **zaloXpose**.
-
-> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `856527e4ec7489b426f4887c233760b9bdd4cf9b817816683660b543c3ec0dc3`
+### Chat, Privacy & Limit Unlocks
+- **Direct Local Message Editor (Triple-Tap):** Triple-tap any message to edit text, per-message text color, timestamp, and quoted reply in-place on Zalo `26.11.02`, or apply custom text/emoji reactions.
+- **Unlimited Pinned Chats & Hidden Features:** Bypasses Zalo `26.11.02` client pin caps (`l6j.e()`, `MAX_ITEM_PIN_PREF`, `pin_setting.maxPin`), community quotas, original HD photo sending, in-chat translate, voice-to-text, AI OCR, and ad/tracking removal.
+- **Anti-Recall, Silent Typing, Block Seen & Privacy Shield:** Keep recalled/deleted messages, hide typing/seen status, blur chats on demand with Privacy Shield, and protect sensitive controls with PBKDF2 PIN + Biometric lock (exponential lockout backoff).
+- **Encrypted Config & Google Drive Backup Bridge:** PBKDF2 + AES-GCM encrypted configuration export/import and local backup utilities.
 
 ---
 
-<a name="english"></a>
+## Download
 
-## English
+Prebuilt standalone 16KB-aligned APKs (`arm64-v8a`, Zalo `26.11.02`) and `SHA256SUMS.txt` are published on the [Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest) page.
 
-**zaloXpose by Cale Nguy3n** is a non-root `arm64-v8a` Zalo Android mod (Android 8–16, Zalo `26.10.x` / `26.11.x` / `26.12+`) delivering a **120Hz Liquid Glass UI**, **real-time Voice DSP & Clone Studio**, **triple-tap 2-tab message editor & custom reactions**, **AES-256-GCM encrypted backups**, **PIN/Biometric App Lock**, **Group/Community member manager**, **photo/video Sticker Studio**, and **persistent DexKit caching**.
+---
 
-### What's New in v2.0.0 (cumulative v1.1.8 → v2.0.0)
+## Building from Source
 
-- **Persistent DexKit Cache (`HookDescriptorCache`):** Atomic `0600` cache fingerprinted by APK size/mtime and module version to accelerate warm launches across loader, `Utils`, `ZaloResolver`, and core privacy hooks.
-- **AES-256-GCM Encrypted Backups (`.zxenc`) & Selective Export/Import:** PBKDF2-HMAC-SHA256 + AES-256-GCM passphrase encryption with `FLAG_SECURE` dialogs and scoped export/import (`all`, `appearance`, `voice_dsp`, `privacy_chat`).
-- **Voice DSP, Clone Studio & NUKE VOICE:** Real-time PCM16 `AudioRecord` DSP with 4 Voice Clone presets (**Woman**, **Man**, **Boy**, **Encrypted Synth**), **NUKE VOICE** (sub-bass overdrive + automatic hardware NS/AEC/AGC bypass), 3-band EQ, Noise Gate, Pitch Shifter (`0.65×–1.55×`), and animated spectrum preview.
-- **Upgraded Control Center & Liquid Glass 120Hz:** Pinned category navigation tabs (`All | Visual | Voice & Chat | Privacy | System`), live status strip, 1-tap NUKE toggle, `ZaloResolver`, and `HookHealthRegistry` diagnostics.
-- **Triple-Tap 2-Tab Message Tools & Rich Custom Reactions:** Local text/time/color/quote editing + custom text/emoji reactions with categorized pickers and customizable counts (`1–99`).
-- **Hardened Security, Performance & Packaging:** `ModUpdateChecker.CURRENT_VERSION` synced from `BuildConfig.VERSION_NAME`, lock-free `Config` & `ResourceHook`, DexKit memory release post-init, 64-bit group/user IDs, 16KB page-aligned packaging, and published `SHA256SUMS.txt`.
+### Prerequisites
+- **JDK 17+**
+- **Android SDK** (`compileSdk 36`, `build-tools 36.0.0`, `minSdk 26`)
 
-### Download & Install
+### Build & Run Unit Tests
+```bash
+./gradlew assembleDebug testDebugUnitTest
+```
 
-1. Download the latest APK and `SHA256SUMS.txt` from **[Releases](https://github.com/CaLeb-Nguy3n/zaloXpose-releases/releases/latest)**.
-2. If you use Play Store Zalo, back up messages and uninstall it first. If upgrading from an older **zaloXpose** build (`v1.1.5` / `v1.1.6` / `v1.1.7`), install directly over it (or tap **Install here** in the update sheet) to keep all data.
-3. Open Zalo → **Me** tab → **zaloXpose**.
+The compiled Xposed module APK is written to:
+```text
+app/build/outputs/apk/debug/app-debug.apk
+```
 
-> **SHA-256 (`zaloXpose_v2.0.0_Zalo_26.11.02.apk`):** `856527e4ec7489b426f4887c233760b9bdd4cf9b817816683660b543c3ec0dc3`
+---
+
+## Credits & Attribution
+- Original upstream project: **[ElectroHeavenVN/ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed)**
+- Maintained & extended by **Cale Nguy3n** (`CaLeb-Nguy3n`)
+- Powered by [libxposed](https://github.com/libxposed/api), [DexKit](https://github.com/LuckyPray/DexKit), and [ShadowHook](https://github.com/bytedance/android-shadowhook).
+
+---
+
+## License
+
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — the same license as the original [ElectroHeavenVN/ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed) repository. See [LICENSE](LICENSE) for the full text.
+
+> **Disclaimer:** This project is provided for educational and personal customization purposes only. It is not affiliated with or endorsed by Zalo / VNG Corporation.

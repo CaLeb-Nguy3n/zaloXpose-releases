@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">zaloXpose</string>
+    <string name="module_description">zaloXpose by Cale Nguy3n — Xposed module for Zalo</string>
+</resources>
